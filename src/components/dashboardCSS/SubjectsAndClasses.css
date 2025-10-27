@@ -1,0 +1,170 @@
+.subjects-container {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.subjects-header {
+  font-size: 1.7rem;
+  margin-bottom: 0.5rem;
+  color: maroon;
+}
+
+.subjects-intro {
+  margin-bottom: 0.75rem;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Action buttons */
+.subjects-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.add-subject-btn,
+.add-class-btn {
+  background-color: maroon;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.add-subject-btn:hover,
+.add-class-btn:hover {
+  background-color: rgb(51, 39, 160);
+}
+
+/* Back button */
+.back-btn {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.back-btn:hover {
+  background-color: #921909;
+}
+
+/* Subject/Class listing */
+.subjects-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.subject-card {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.subject-card:hover {
+  transform: scale(1.02);
+}
+
+.subject-card h3 {
+  color: maroon;
+  margin-bottom: 0.5rem;
+}
+
+.subject-card p {
+  margin: 0.2rem 0;
+  color: #444;
+}
+
+/* Delete/Edit buttons inside cards */
+.card-actions {
+  margin-top: 10px;
+}
+
+.card-actions button {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* === New Updates Below === */
+
+/* Wrapper to center the form */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 2rem;
+}
+
+/* Subject & Class Forms */
+.subject-form {
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fdfdfd;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs and selects */
+.subject-form input,
+.subject-form select {
+  display: block;
+  width: 80%; /* Medium width */
+  padding: 0.6rem;
+  margin: 0.5rem auto 1rem auto; /* Centered */
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Class checkbox list */
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.checkbox-grid label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Save Button */
+.save-btn {
+  display: block;
+  margin: 1rem auto 0 auto;
+  padding: 0.6rem 1.2rem;
+  background-color: maroon;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  width: fit-content; /* Keep button size tight */
+  transition: background-color 0.2s ease-in-out;
+}
+
+.save-btn:hover {
+  background-color: #6c63ff;
+}

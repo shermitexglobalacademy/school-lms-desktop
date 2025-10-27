@@ -1,0 +1,335 @@
+.page-container {
+  padding: 20px;
+}
+
+.payments-table-wrapper {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.90rem;
+}
+
+.payments-table th,
+.payments-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.payments-table th {
+  background-color: #800000;
+  color: white;
+}
+
+.payment-date-filter-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.payment-date-filter-row input[type="number"] {
+  padding: 4px 8px;
+  font-size: 13px;
+  height: 30px;
+  width: 100px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.payment-date-filter-row .clear-date-btn {
+  padding: 4px 10px;
+  font-size: 12px;
+  height: 32px;
+  background-color: #9e9797;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.payment-date-filter-row .clear-date-btn:hover {
+  background-color: #d5d5d5;
+}
+
+.monthly-summary-table-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.monthly-summary-table {
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.monthly-summary-table th,
+.monthly-summary-table td {
+  padding: 10px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.monthly-summary-table th {
+  background-color: #800000; /* maroon */
+  color: white;
+  font-weight: 600;
+}
+
+.monthly-summary-table tr:last-child td {
+  border-bottom: none;
+}
+
+.payment-content-container {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  margin-top: 15px;
+}
+
+/* Record payments page*/
+.payment-content-container {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.added-items {
+  margin-top: 1rem;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.save-button {
+  margin-top: 1rem;
+  background: green;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* generate invoice */
+
+.generate-invoice-page {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.generate-invoice-container {
+  background: #fcfafa;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 900px;
+}
+
+/* Search bar */
+.generate-invoice-search {
+  position: relative;
+  margin-top: 20px;
+}
+
+.generate-invoice-search-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.generate-invoice-search-input:focus {
+  border-color: #800000;
+}
+
+/* Suggestions */
+.generate-invoice-suggestion-list {
+  list-style: none;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  z-index: 10;
+  width: 100%;
+  max-height: 150px;
+  overflow-y: auto;
+  top: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.generate-invoice-suggestion-item {
+  padding: 10px 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #333;
+  transition: background-color 0.2s ease;
+}
+
+.generate-invoice-suggestion-item:hover {
+  background-color: #f1f1f1;
+}
+
+/* Invoice Preview Card */
+.invoice-preview {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.invoice-preview h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #800000;
+}
+
+.invoice-preview p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* Preview Table */
+.invoice-preview-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.invoice-preview-table th,
+.invoice-preview-table td {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.invoice-preview-table th {
+  background-color: #800000;
+  color: white;
+  font-weight: 600;
+}
+
+/* Buttons (print + export) */
+.generate-invoice-actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.generate-invoice-actions .edit-button {
+  width: 160px;
+  height: 36px;
+  background-color: maroon;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.generate-invoice-actions .edit-button:hover {
+  background-color: #8b0000;
+}
+
+.generate-invoice-actions .edit-button + .edit-button {
+  margin-left: 10px;
+}
+
+.invoice-student-details {
+  margin: 0 auto 20px auto; /* center horizontally + add spacing below */
+  background-color: #fdfdfd;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+  max-width: 550px;
+}
+
+.student-info-table {
+  width: 100%;
+  font-size: 0.95rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.student-info-table td {
+  padding: 6px 10px;
+  vertical-align: top;
+  color: #333;
+  text-align: left;
+}
+
+.student-info-table td:first-child {
+  font-weight: bold;
+  width: 130px;
+  color: #444;
+  text-align: left;
+}
+
+/* Timetable blinking paragraph */
+@keyframes blinkThreeTimesThenPause {
+  0%, 100% {
+    opacity: 1;
+  }
+  8.3%, 16.6%, 25% {
+    opacity: 0;
+  }
+  12.5%, 20.8%, 29.1% {
+    opacity: 1;
+  }
+  30%,
+  99% {
+    opacity: 1;
+  }
+}
+
+.blink-reminder {
+  animation: blinkThreeTimesThenPause 8s infinite;
+}
+
+.custom-label {
+  width: 315px !important;
+  flex: none !important;
+}
+
+.summary-totals table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.summary-totals td, .summary-totals th {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+}
+

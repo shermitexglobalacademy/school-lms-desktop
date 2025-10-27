@@ -1,0 +1,85 @@
+.stopwatch-container {
+    min-height: 100vh;
+    background-color: white;
+    color: #111;
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .dark .stopwatch-container {
+    background-color: #111;
+    color: #eee;
+  }
+  
+  .academy-heading {
+    color: maroon;
+    font-weight: bold;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .subheading {
+    text-decoration: underline;
+    font-weight: 600;
+    margin-bottom: 2rem;
+  }
+  
+  .timer-display {
+    font-size: 2.5rem;
+    font-family: monospace;
+    margin-bottom: 1.5rem;
+  }
+  
+  .button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .button-group button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    min-width: 100px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #4b5563;
+    color: white;
+    transition: background 0.3s;
+  }
+  
+  .button-group button:hover {
+    background-color: #374151;
+  }
+  
+  .countdown-input {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    width: 200px;
+  }
+  
+  .lap-list {
+    text-align: left;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .lap-list h3 {
+    margin-bottom: 0.5rem;
+  }
+  
+  .lap-list ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .lap-list li {
+    padding: 0.3rem 0;
+    border-bottom: 1px solid #ccc;
+  }
+  

@@ -1,0 +1,191 @@
+.food-menu-wrapper {
+  background-color: white;
+  padding: 30px 24px;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: 30px auto;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.1);
+}
+
+.food-menu-container h2 {
+  display: flex;
+  justify-content: center;  /* Center horizontally */
+  align-items: center;
+  gap: 8px;
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;       /* Optional: aligns text in case it wraps */
+}
+
+.label-icon {
+  font-size: 28px;
+  color: #6c63ff;
+}
+
+/* Buttons */
+
+.view-history-btn,
+.add-item-btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  min-width: 140px; /* consistent width for these */
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.save-menu-btn {
+  padding: 0 6px;
+  width: 140px;
+  font-size: 14px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  transition: background-color 0.2s ease;
+}
+
+.save-menu-btn:hover {
+  background-color: #1e7e34;
+}
+
+.view-history-btn {
+  margin-top: 15px;
+  background-color: #f19136;
+}
+
+.view-history-btn:hover {
+  background-color: #d87824;
+}
+
+.add-item-btn {
+  background-color: #6c63ff;
+  color: white;
+  margin-right: 12px;
+}
+
+.add-item-btn:hover {
+  background-color: #574fd6;
+}
+
+.btn-icon {
+  font-size: 16px;
+}
+
+/* Header buttons container */
+
+.menu-header-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.left-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Table styling */
+
+.menu-table {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.menu-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.menu-table th,
+.menu-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+/* Filter row */
+
+.filter-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.filter-select {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  color: #333;
+  cursor: pointer;
+  height: 36px;
+  min-width: 180px;
+}
+
+/* Input rows */
+
+.menu-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+  align-items: center;
+}
+
+.menu-select,
+.menu-row input {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  color: #333;
+  flex: 1;
+  min-width: 140px;
+}
+
+/* Delete button */
+
+.delete-row-btn {
+  background-color: #e74c3c;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 0 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  height: 36px;
+  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.delete-row-btn:hover {
+  background-color: #c0392b;
+}

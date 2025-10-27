@@ -1,0 +1,377 @@
+.notebook-container {
+    display: flex;
+    background-color: #fff;
+    min-height: 100vh;
+    color: #000;
+  }
+  
+  .notebook-sidebar {
+    width: 250px;
+    padding: 1rem;
+    border-right: 1px solid #ccc;
+    background-color: #f9f9f9;
+  }
+  
+  .notebook-sidebar h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .notebook-sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .notebook-sidebar li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+  }
+  
+  .notebook-sidebar li span:hover {
+    text-decoration: underline;
+  }
+  
+  .notebook-sidebar button {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+  }
+  
+  .notebook-main {
+    flex: 1;
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .notebook-main h1 {
+    color: maroon;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .notebook-subheading {
+    text-decoration: underline;
+    margin-bottom: 1rem;
+  }
+  
+  .notebook-main textarea {
+    width: 100%;
+    height: 70vh;
+    padding: 1rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: none;
+  }
+
+  .save-button {
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    background-color: maroon;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .save-button:hover {
+    background-color: #8b0000;
+  }
+
+  /* notebook page styling updates */
+/* Force black text and left alignment in editor */
+.tiptap-editor {
+  min-height: 300px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  color: black !important;
+  font-size: 1rem;
+  outline: none;
+  line-height: 1.6;
+  text-transform: capitalize;
+  text-align: left; /* 🟢 Ensure text aligns left */
+}
+
+/* Tiptap uses .ProseMirror internally */
+.tiptap-editor .ProseMirror {
+  outline: none;
+  min-height: 280px;
+  /* color: black !important;  */
+  text-align: left;
+  cursor: text;
+  caret-color: black;
+  padding: 0;
+}
+
+/* Allow clicking anywhere in empty space to start typing */
+.tiptap-editor .ProseMirror:focus {
+  outline: none;
+}
+
+/* placeholder styling */
+.tiptap-editor .is-empty::before {
+  content: attr(data-placeholder);
+  color: #aaa;
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+/* override inherited centering from parent container */
+.notebook-main h1,
+.notebook-main h2.notebook-subheading {
+  text-align: center;
+}
+
+/* WRAPPER */
+.notebook-editor {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 300px;
+  margin-bottom: 1rem;
+  background-color: #fff;
+  text-align: left;
+}
+
+/* INNER CONTENT */
+.notebook-editor .ProseMirror {
+  color: black !important;  
+  background-color: white !important;
+  caret-color: black;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-transform: capitalize;
+  outline: none;
+  text-align: left;
+}
+
+.editor-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.editor-toolbar button {
+  padding: 6px 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  background-color: #f3f3f3;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.editor-toolbar button.active {
+  background-color: maroon;
+  color: white;
+}
+
+.editor-toolbar input[type="color"] {
+  width: 32px;
+  height: 32px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Title Input */
+.note-title-input {
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 1rem;
+  width: 50%; /* Or use a specific width like 600px if needed */
+}
+
+/* Suggestions + Search */
+.search-container {
+  position: relative;
+  width: 100%;
+}
+
+.sidebar-search-input {
+  width: 100%;
+  max-width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.suggestion-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-top: none;
+  z-index: 5;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.suggestion-item {
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+}
+
+.suggestion-item:hover {
+  background-color: #f2f2f2;
+}
+
+.no-match {
+  padding: 8px 12px;
+  color: #888;
+  font-style: italic;
+}
+
+/* New Note Button */
+.new-note-btn {
+  margin-bottom: 0.75rem;
+  padding: 8px 12px;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.new-note-btn:hover {
+  background-color: #6c63ff;
+}
+
+/* Recent Notes List */
+.recent-notes-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.5rem;
+}
+
+.note-list-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px dashed #ddd;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.note-title-text {
+  flex-grow: 1;
+  flex-shrink: 1;
+  min-width: 0; /* important for ellipsis */
+  font-size: 0.95rem;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+  color: #000;
+  text-align: left;
+}
+
+.note-list-item button {
+  flex-shrink: 0;
+  width: 30px;  /* fixed width for alignment */
+  min-width: 30px;
+  text-align: center; /* center the emoji/icon */
+  padding: 0;
+  font-size: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: red;
+}
+
+.note-title-text:hover {
+  text-decoration: underline;
+}
+
+.no-notes {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+.note-tags-input {
+  margin-bottom: 0.5rem; padding: 6px; width: 95%;
+}
+
+.notebook-main h1 {
+  font-size: 1.5rem; /* smaller than default */
+  text-align: center;
+  margin-bottom: 0.25rem;
+}
+
+.notebook-main h2 {
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+
+
+/* Timetable blinking paragraph */
+@keyframes blinkThreeTimesThenPause {
+  0%, 100% {
+    opacity: 1;
+  }
+  8.3%, 16.6%, 25% {
+    opacity: 0;
+  }
+  12.5%, 20.8%, 29.1% {
+    opacity: 1;
+  }
+  30%,
+  99% {
+    opacity: 1;
+  }
+}
+
+.blink-reminder {
+  animation: blinkThreeTimesThenPause 8s infinite;
+}
+
+.notification-dropdown {
+  background: white;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+}
+
+.notif-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 0.9rem;
+}
+
+.notif-list li {
+  margin-bottom: 0.5rem;
+}
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+

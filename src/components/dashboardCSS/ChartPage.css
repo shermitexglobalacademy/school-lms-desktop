@@ -1,0 +1,24 @@
+.chart-page-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 20px;
+}
+
+.chart-card {
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.05);
+}
+
+.chart-title {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}

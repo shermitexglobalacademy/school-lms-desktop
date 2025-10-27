@@ -1,0 +1,189 @@
+.parent-enquiries-wrapper {
+  padding: 20px;
+}
+
+.parent-enquiries-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.parent-enquiries-container h2 {
+  text-align: center;
+  color: #800000;
+  margin-bottom: 20px;
+}
+
+.parent-enquiries-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.filters-left {
+  display: flex;
+  gap: 10px;
+}
+
+.filters-left select,
+.filters-left input[type="date"] {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-enquiry-btn-container {
+  text-align: center;
+  flex: 1;
+}
+
+.add-enquiry-btn {
+  background-color: #800000;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-enquiry-btn:hover {
+  background-color: #800000;
+}
+
+.parent-enquiries-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.parent-enquiries-table table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* makes width rules respected */
+  background-color: white;
+  font-size: 14px;
+}
+
+.parent-enquiries-table th,
+.parent-enquiries-table td {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+  vertical-align: top;
+  word-wrap: break-word;       /* allows long words to wrap */
+  white-space: normal;         /* allows multi-line text */
+}
+
+/* Column width control */
+.parent-enquiries-table th:nth-child(1),
+.parent-enquiries-table td:nth-child(1) {
+  width: 40px; /* # column small */
+  text-align: center;
+}
+
+.parent-enquiries-table th:nth-child(2),
+.parent-enquiries-table td:nth-child(2) {
+  width: 160px; /* Parent Name */
+}
+
+.parent-enquiries-table th:nth-child(3),
+.parent-enquiries-table td:nth-child(3) {
+  width: 110px; /* Phone */
+}
+
+.parent-enquiries-table th:nth-child(4),
+.parent-enquiries-table td:nth-child(4) {
+  width: 180px; /* Email */
+}
+
+.parent-enquiries-table th:nth-child(5),
+.parent-enquiries-table td:nth-child(5) {
+  width: 90px; /* Grade */
+  text-align: center;
+}
+
+.parent-enquiries-table th:nth-child(6),
+.parent-enquiries-table td:nth-child(6) {
+  width: 80px; /* Learners */
+  text-align: center;
+}
+
+.parent-enquiries-table th:nth-child(7),
+.parent-enquiries-table td:nth-child(7) {
+  width: 180px; /* Address */
+}
+
+.parent-enquiries-table th:nth-child(8),
+.parent-enquiries-table td:nth-child(8) {
+  width: 200px; /* Enquiry */
+}
+
+.parent-enquiries-table th:nth-child(9),
+.parent-enquiries-table td:nth-child(9) {
+  width: 100px; /* Date */
+  text-align: center;
+}
+
+.parent-enquiries-table th:nth-child(10),
+.parent-enquiries-table td:nth-child(10) {
+  width: 70px; /* Action reduced width */
+  text-align: center;
+}
+
+.parent-enquiries-table th {
+  background-color: #800000;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+/* Compact dropdown inside Action column */
+.action-dropdown {
+  padding: 3px 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  width: 70px; /* smaller width */
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.add-mode input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.save-enquiry-btn,
+.cancel-enquiry-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin-right: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-enquiry-btn {
+  background-color: #800000;
+  color: white;
+}
+
+.save-enquiry-btn:hover {
+  background-color: #800000;
+}
+
+.cancel-enquiry-btn {
+  background-color: #295eee;
+}
+
+.cancel-enquiry-btn:hover {
+  background-color: #bbb;
+}
+

@@ -1,0 +1,117 @@
+.food-details-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.food-details-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 1000px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.food-details-container h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 22px;
+  margin-bottom: 25px;
+  justify-content: center;
+  color: #333;
+}
+
+.label-icon {
+  font-size: 26px;
+  color: #6c63ff;
+}
+
+.category-icon {
+  color: #6c63ff;
+  margin-right: 5px;
+  font-size: 16px;
+  vertical-align: middle;
+}
+
+.category-filter {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.category-filter select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+.food-table {
+  overflow-x: auto;
+}
+
+.learners-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  font-size: 14px;
+}
+
+.learners-table th,
+.learners-table td {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.learners-table th {
+  background-color: #9c0202;
+  color: white;
+}
+
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.pagination-controls button {
+  padding: 6px 12px;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.pagination-controls button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.export-button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.edit-button {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.edit-button:hover {
+  background-color: #921909;
+}

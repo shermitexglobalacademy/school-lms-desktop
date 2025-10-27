@@ -1,0 +1,176 @@
+/* Basic styling for login page */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    text-align: center;
+  }
+  
+  .login-logo {
+    width: 150px; /* Set logo width */
+    margin-bottom: 20px;
+  }
+  
+  h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  .input-field {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+  }
+  
+  .login-button {
+    padding: 10px 20px;
+    width: 250px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .login-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .error-message {
+    color: red;
+    font-size: 0.9rem;
+  }
+
+  /* Layout and background remain unchanged */
+.Login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 85vh;
+  padding: 50px;
+  background-image: url('./images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: Arial, sans-serif;
+}
+
+.Login-container {
+  background-color: rgba(255, 255, 255, 0.90);
+  padding: 30px 40px;
+  border-radius: 15px;
+  border: 2px solid lightgray;
+  width: 100%;
+  max-width: 1000px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Login-logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.welcome-heading {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* INPUT container now has fixed width */
+.input-container {
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* move content to start */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  background-color: white;
+  padding: 0 10px;
+}
+
+.input-icon {
+  width: 24px;
+  margin-right: 10px;
+}
+
+input {
+  flex: 1;
+  border: none;
+  padding: 12px 8px;
+  font-size: 16px;
+  outline: none;
+  background-color: transparent;
+  text-align: left;
+}
+
+/* BUTTON stays full-width */
+button {
+  width: 100%;
+  max-width: 300px; /* limit width */
+  padding: 12px;
+  background-color: cornflowerblue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #3b79d1;
+}
+
+p {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Blinking for 3s (3 blinks), repeat */
+@keyframes blinkControl {
+  0%, 10%, 20%, 30%, 40%, 50%, 60%, 70%, 80%, 90%, 100% {
+    opacity: 1;
+  }
+  5%, 15%, 25% {
+    opacity: 0;
+  }
+}
+
+.blinking-heading {
+  color: maroon;
+  font-size: 26px;
+  font-weight: bold;
+  animation: blinkControl 8s infinite;
+}
+
+.forgot-password-link {
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.forgot-password-link:hover {
+  color: #0056b3;
+}
+
+  

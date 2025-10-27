@@ -1,0 +1,158 @@
+.chat-container {
+  display: flex;
+  height: 85vh;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* Left panel */
+.chat-users-panel {
+  width: 25%;
+  border-right: 1px solid #eee;
+  padding: 1rem;
+  overflow-y: auto;
+  background: #fafafa;
+}
+.chat-user {
+  padding: 0.5rem;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 0.3rem;
+}
+.chat-user:hover {
+  background: #f0f0f0;
+}
+.chat-user.active {
+  background: #e6e6e6;
+  font-weight: bold;
+}
+.chat-role {
+  display: block;
+  font-size: 0.8rem;
+  color: #6003f7;
+}
+
+/* Right panel */
+.chat-messages-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.chat-header {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  font-weight: bold;
+}
+.chat-body {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  background: #fdfdfd;
+}
+.chat-bubble {
+  max-width: 60%;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px;
+  background: #f1f1f1;
+}
+.chat-bubble.self {
+  background: #0078ff;
+  color: white;
+  margin-left: auto;
+}
+.chat-time {
+  font-size: 0.7rem;
+  color: gray;
+  text-align: right;
+}
+.delete-btn {
+  background: none;
+  border: none;
+  color: rgb(238, 169, 169);
+  cursor: pointer;
+  margin-left: 5px;
+  width: 100px; 
+}
+
+.chat-input-area {
+  display: flex;
+  padding: 0.5rem;
+  border-top: 1px solid #eee;
+}
+.chat-input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.chat-send-btn {
+  margin-left: 0.5rem;
+  background: #6003f7;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  width: 100px; 
+}
+.no-user-selected, .no-messages {
+  margin: auto;
+  text-align: center;
+  color: gray;
+}
+
+.chat-bubble {
+  max-width: 45%;
+  padding: 8px 12px;
+  margin: 4px 0;
+  border-radius: 12px;
+  background-color: #f0f0f0;
+}
+
+.chat-bubble.self {
+  background-color: #6003f7;
+  color: #fff;
+  margin-left: auto; /* push to right */
+}
+
+.chat-bubble.other {
+  background-color: #e5e5ea;
+  color: #000;
+  margin-right: auto; /* push to left */
+}
+
+/* Timestamp color for self messages */
+.chat-bubble.self .chat-time {
+  color: #fff; /* white timestamp */
+}
+
+
+
+
+/* send messages */
+.send-messages {
+  display: flex;
+  padding: 0.5rem;
+  background: #fff;
+  border-top: 1px solid #ddd;
+}
+
+.send-input {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.send-btn {
+  margin-left: 0.5rem;
+  background: maroon;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}

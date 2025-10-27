@@ -1,0 +1,114 @@
+.notifications-container {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 1000px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.notif-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.notification-card {
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.notification-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px 0;
+}
+
+.notif-avatar {
+  margin-right: 10px;
+  font-size: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+}
+
+.avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.notif-info {
+  flex: 1;
+  font-size: 14px;
+  color: #0a013a;
+}
+
+.notif-time {
+  font-size: 12px;
+  color: gray;
+  margin-top: 4px;
+}
+
+.notif-separator {
+  border-bottom: 1px solid #eee;
+  margin: 10px 0;
+}
+
+.see-all-btn {
+  text-align: center;
+  color: #6c63ff;
+  cursor: pointer;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.full-list {
+  border-bottom: 1px solid #eee;
+}
+
+.pagination-controls {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.pagination-controls button {
+  margin: 0 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #c52f2f;
+  color: white;
+  cursor: pointer;
+}
+
+.pagination-controls button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+/* blinking dot class (only used in AdminDashboard) */
+.notification-dot {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  height: 10px;
+  width: 10px;
+  background-color: rgb(248, 252, 3);
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.blink {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}

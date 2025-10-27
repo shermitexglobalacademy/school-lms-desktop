@@ -1,0 +1,108 @@
+{
+  "name": "school-lms-desktop",
+  "version": "0.1.0",
+  "description": "Offline-capable desktop version of Shermitex Global Academy School Management System",
+  "homepage": "./",
+  "author": "Shermitex Global Academy",
+  "private": true,
+  "main": "electron.js",
+  "dependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@tiptap/extension-color": "^2.23.1",
+    "@tiptap/extension-placeholder": "^2.23.1",
+    "@tiptap/extension-text-style": "^2.23.1",
+    "@tiptap/extension-underline": "^2.23.1",
+    "@tiptap/react": "^2.23.1",
+    "@tiptap/starter-kit": "^2.23.1",
+    "chart.js": "^4.5.0",
+    "dexie": "^4.2.1",
+    "electron-updater": "^6.6.2",
+    "firebase": "^11.6.0",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^3.5.23",
+    "mathjs": "^14.4.0",
+    "react": "^19.1.0",
+    "react-calendar": "^5.1.0",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.5.0",
+    "react-scripts": "5.0.1",
+    "recharts": "^3.1.0",
+    "sweetalert2": "^11.22.0",
+    "web-vitals": "^2.1.4"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^35.7.5",
+    "electron-builder": "^26.0.12"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "cross-env GENERATE_SOURCEMAP=false react-scripts build",
+    "electron": "cross-env ELECTRON_START_URL=http://localhost:3000 electron .",
+    "electron-dev": "npm run build && electron .",
+    "dist": "electron-builder --win nsis --x64 --publish never",
+    "clean": "powershell Remove-Item -Recurse -Force dist, build -ErrorAction SilentlyContinue",
+    "build-all": "npm run clean && npm run build && npm run dist"
+  },
+  "build": {
+    "appId": "com.shermitex.global.academy",
+    "productName": "Shermitex Global Academy",
+    "directories": {
+      "buildResources": ".",
+      "output": "dist"
+    },
+    "files": [
+      {
+        "from": "build",
+        "to": "build/build",
+        "filter": [
+          "**/*"
+        ]
+      },
+      "electron.js",
+      "preload.js",
+      "package.json",
+      "shermitex_global.ico"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/dexie/**/*",
+      "node_modules/firebase/**/*"
+    ],
+    "npmRebuild": false,
+    "win": {
+      "icon": "shermitex_global.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Shermitex Global Academy",
+      "createDesktopShortcut": true
+    }
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

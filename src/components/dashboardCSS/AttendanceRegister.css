@@ -1,0 +1,224 @@
+.attendance-page {
+  padding: 20px;
+  background-color: #fcfbfb;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.attendance-page h2,
+.attendance-page h3 {
+  margin-bottom: 15px;
+  color: #800000; /* Maroon tone */
+}
+
+.attendance-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.attendance-filters input,
+.attendance-filters select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  min-width: 150px;
+}
+
+.attendance-filters input[type="date"] {
+  width: 150px !important;   /* Force smaller width */
+  min-width: unset !important; /* Override your earlier min-width */
+  max-width: 100%;            /* Ensure responsiveness */
+  flex: 0 0 auto;             /* Prevent growing in flex container */
+}
+
+.student-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.student-entry {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.student-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 200px;
+}
+
+.student-avatar {
+  font-size: 30px;
+  color: #800000;
+}
+
+.status-options {
+  display: flex;
+  gap: 1px;
+  flex-wrap: wrap;
+}
+
+.status-options label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #f1f1f1;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.student-entry textarea {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 200px;
+  min-height: 36px;
+  resize: vertical;
+}
+
+.save-button {
+  background-color: #394be7;
+  color: white;
+  border: none;
+  padding: 6px 12px; /* 🔽 reduced height & width */
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;   /* 🔽 smaller text */
+  margin-top: 10px;  /* 🔽 slightly less top margin */
+}
+
+.save-button:hover {
+  background-color: #a30000;
+}
+
+/* Summary Section */
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  flex: 1;
+  min-width: 140px;
+  padding: 16px;
+  background-color: #fff;
+  border-left: 6px solid #800000;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  font-weight: bold;
+  text-align: center;
+}
+
+/* History Table */
+.history-table {
+  overflow-x: auto;
+  background-color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-top: 15px;
+  max-width: 917px; /* ⬅️ Reduced overall width */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.history-table table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.history-table th,
+.history-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.history-table th {
+  background-color: #800000;
+  color: white;
+  font-weight: 600;
+}
+
+
+@media screen and (max-width: 768px) {
+  .attendance-filters,
+  .summary-cards {
+    flex-direction: column;
+  }
+
+  .student-entry {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-info {
+    margin-bottom: 10px;
+  }
+}
+
+.student-list-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-top: 20px;
+}
+
+.student-group {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.student-entry {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.student-info {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.student-avatar {
+  font-size: 1.5rem;
+  color: #555;
+}
+
+.status-options label {
+  margin-right: 10px;
+}
+
+.student-entry textarea {
+  height: 50px;       /* ⬅️ Reduced height */
+  resize: vertical;   /* Optional: allow vertical resizing only */
+  font-size: 13px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 250px;   /* Optional: to limit how wide it stretches */
+}

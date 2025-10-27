@@ -1,0 +1,323 @@
+.calendar-page-container {
+  padding: 2rem;
+  max-width: 950px;
+  width: 95%;
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.calendar-wrapper {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.selected-info {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.event-indicator {
+  font-size: 0.7rem;
+  background: #b30000;
+  color: white;
+  padding: 2px 4px;
+  margin-top: 4px;
+  border-radius: 4px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.react-calendar__tile.highlight {
+  background-color: #ffe3e3 !important;
+  border: 1px solid #d9534f;
+  border-radius: 8px;
+}
+
+.calendar-actions {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.add-event-btn {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.add-event-btn:hover {
+  background-color: #921909;
+}
+
+.back-btn {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.back-btn:hover {
+  background-color: #921909;
+}
+
+.activity-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.activity-item small {
+  display: block;
+  color: #666;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.activity-item.past {
+  opacity: 0.6;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.65rem;
+}
+
+.section-title {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  color: #444;
+}
+
+.activity-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.activity-card {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-3px);
+}
+
+.activity-card.past {
+  opacity: 0.7;
+}
+
+.activity-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.activity-desc {
+  font-size: 0.95rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.empty-message {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+.timetable-edit-grid {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.timetable-edit-grid th,
+.timetable-edit-grid td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* First column (DAY labels) - reduced width and left aligned */
+.timetable-edit-grid td:first-child,
+.timetable-edit-grid th:first-child {
+  text-align: left;
+  padding: 16px 8px;
+  min-width: 70px; /* reduced from 80px */
+  max-width: 60px;
+  width: 8%;       /* reduced width % */
+}
+
+/* Second column (TIME) - reduced width */
+.timetable-edit-grid th:nth-child(2),
+.timetable-edit-grid td:nth-child(2) {
+  min-width: 60px; /* reduced from 70px */
+  max-width: 50px;
+  width: 7%;       /* reduced width % */
+}
+
+/* Other columns (periods  REG, 1-10) - increased width */
+.timetable-edit-grid th:not(:first-child):not(:nth-child(2)),
+.timetable-edit-grid td:not(:first-child):not(:nth-child(2)) {
+  min-width: 57px; /* increased from 50px */
+  max-width: 80px; /* increased from 60px */
+  width: 10%;      /* increased width % */
+}
+
+/* Header background */
+.timetable-edit-grid thead {
+  background-color: #800000;
+  color: white;
+}
+
+/* Activity cells highlight */
+.activity-cell {
+  background-color: #ffe4b2;
+}
+
+.event-lists {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.section-title {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.empty-message {
+  font-style: italic;
+  color: #999;
+}
+
+.activity-card {
+  border: 1px solid #ddd;
+  border-left: 5px solid #800000;
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  background: #fff;
+}
+
+.activity-card.activity {
+  border-left-color: #ff9800;
+  background: #fff7e6;
+}
+
+.activity-title {
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+/* Table input fields inside editable timetable cells */
+.timetable-edit-grid td textarea {
+  font-size: 0.7rem;
+  width: 100%;
+  padding: 2px;              /* Reduced padding */
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+  background-color: transparent;
+  text-align: center;
+
+  white-space: normal;
+  word-break: break-word;
+  overflow: hidden;
+
+  height: auto;
+  min-height: 22px;          /* Less height */
+  line-height: 1.1;          /* Tighter lines */
+  resize: none;
+}
+
+/* Optional: add max character width */
+.timetable-edit-grid td input::placeholder {
+  color: #bbb;
+  font-size: 0.7rem;
+}
+
+/* Very orange for BREAK row */
+.break-row {
+  background-color: #ffb347 !important; /* bright orange */
+}
+
+/* Optional: style text inside too */
+.break-row input {
+  background-color: #ffb347;
+  font-weight: bold;
+}
+
+/* Light Maroon for BREAK column */
+.break-column {
+  background-color: #a56c78 !important; /* light maroon */
+  color: white;
+  font-weight: bold;
+}
+
+/* Light Grey for REG column */
+.reg-column {
+  background-color: rgb(122, 108, 108) !important; /* Light grey */
+  color: white;
+  font-weight: bold;
+}
+
+/* 👻 Empty cell inside BREAK or REG column */
+.break-column textarea::placeholder,
+.reg-column textarea::placeholder {
+  color: white;
+  font-style: italic;
+}
+
+.export-button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Timetable blinking paragraph */
+@keyframes blinkThreeTimesThenPause {
+  0%, 100% {
+    opacity: 1;
+  }
+  8.3%, 16.6%, 25% {
+    opacity: 0;
+  }
+  12.5%, 20.8%, 29.1% {
+    opacity: 1;
+  }
+  30%,
+  99% {
+    opacity: 1;
+  }
+}
+
+.blink-reminder {
+  animation: blinkThreeTimesThenPause 8s infinite;
+}
+
+
+
+

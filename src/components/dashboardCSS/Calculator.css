@@ -1,0 +1,169 @@
+:root {
+    --bg-color: #f5f2f2;
+    --inner-bg: #f2f2f2;
+    --text-color: #000;
+  }
+  
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-color: #111;
+      --inner-bg: #1d1d1d;
+      --text-color: #fff;
+    }
+  }
+  
+  .calculator-outer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+  }
+  
+  .calculator-inner {
+    margin: 0 auto;
+    max-width: 380px;
+    padding: 1rem;
+    border-radius: 10px;
+    background-color: var(--inner-bg);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .calculator-container {
+    text-align: center;
+    color: var(--text-color);
+  }
+  
+  .academy-heading {
+    font-weight: bold;
+    color: maroon;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .subheading {
+    text-decoration: underline;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+  }
+  
+  .calculator-display {
+    margin: 1rem auto;
+    max-width: 300px;
+  }
+  
+  .calculator-display input {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1.4rem;
+    text-align: right;
+    border: 1px solid #ccc;
+    margin-bottom: 0.5rem;
+    background: var(--inner-bg);
+    color: var(--text-color);
+  }
+  
+  .calculator-result {
+    text-align: right;
+    font-size: 1.2rem;
+    color: green;
+    min-height: 1.5rem;
+  }
+  
+  .calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.6rem;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+  
+  .calculator-buttons button {
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: none;
+    background-color: #e0e0e0;
+    color: #000;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+  }
+  
+  .calculator-buttons button:hover {
+    background-color: #ccc;
+  }
+  
+  @media (prefers-color-scheme: dark) {
+    .calculator-buttons button {
+      background-color: #444;
+      color: #fff;
+    }
+  
+    .calculator-buttons button:hover {
+      background-color: #666;
+    }
+  }
+  
+  .memory-functions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .memory-functions button {
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: none;
+    background-color: #e0e0e0;
+    color: #000;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .memory-functions button:hover {
+    background-color: #ccc;
+  }
+  
+  @media (prefers-color-scheme: dark) {
+    .memory-functions button {
+      background-color: #444;
+      color: #fff;
+    }
+  
+    .memory-functions button:hover {
+      background-color: #666;
+    }
+  }
+  
+  .history {
+    margin-top: 1.5rem;
+    max-width: 350px;
+    margin: 0 auto;
+    text-align: left;
+    max-height: 200px;
+    overflow-y: auto;
+    color: var(--text-color);
+  }
+  
+  .history h3 {
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--text-color);
+  }
+  
+  .history ul {
+    padding: 0;
+    list-style: none;
+  }
+  
+  .history li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ccc;
+    color: var(--text-color);
+  }
+  
+  .history li:last-child {
+    border-bottom: none;
+  }
+  

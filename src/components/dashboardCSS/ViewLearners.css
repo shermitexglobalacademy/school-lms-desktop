@@ -1,0 +1,184 @@
+.view-learners-container {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.view-learners-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.learners-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  font-size: 14px;
+}
+
+.learners-table th,
+.learners-table td {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.learners-table th {
+  background-color: #9c0202;
+  color: white;
+}
+
+
+.wide-column {
+  max-width: 240px;
+  min-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Dropdown styles */
+.action-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-button {
+  background-color: #6c63ff;
+  color: white;
+  padding: 6px 10px;
+  font-size: 13px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ccc;
+  min-width: 140px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 100;
+  top: 100%;
+  right: 0; /* Position dropdown to the left of the button */
+  transform: translateX(-10%); /* Shift it to the left side */
+}
+
+.action-dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu div {
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #333;
+}
+
+.dropdown-menu div:hover {
+  background-color: #f0f0f0;
+}
+
+.search-input {
+  padding: 8px 12px;
+  width: 60%;
+  max-width: 400px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.pagination-controls button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #6c63ff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pagination-controls button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.search-container {
+  position: relative;
+  width: 60%;
+  max-width: 400px;
+  margin: 0 auto 20px auto; /* center horizontally and add bottom margin */
+}
+
+/* Suggestion list stays the same */
+.suggestion-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  margin-top: 0;
+  z-index: 200;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.no-match {
+  padding: 10px;
+  color: #888;
+  text-align: center;
+}
+
+.clear-filter-btn {
+  margin-top: 10px;
+  background-color: #7b1e3a;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.filter-panel {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0 20px;
+}
+
+.filter-panel select {
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.suggestion-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* # column */
+.narrow-column {
+  width: 40px;
+  text-align: center;
+}
