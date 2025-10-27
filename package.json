@@ -1,6 +1,6 @@
 {
   "name": "school-lms-desktop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Offline-capable desktop version of Shermitex Global Academy School Management System",
   "homepage": "./",
   "author": "Shermitex Global Academy",
@@ -45,7 +45,7 @@
     "build": "cross-env GENERATE_SOURCEMAP=false react-scripts build",
     "electron": "cross-env ELECTRON_START_URL=http://localhost:3000 electron .",
     "electron-dev": "npm run build && electron .",
-    "dist": "electron-builder --win nsis --x64 --publish never",
+    "dist": "electron-builder --win nsis --x64 --publish always",
     "clean": "powershell Remove-Item -Recurse -Force dist, build -ErrorAction SilentlyContinue",
     "build-all": "npm run clean && npm run build && npm run dist"
   },
@@ -56,6 +56,13 @@
       "buildResources": ".",
       "output": "dist"
     },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "shermitexglobalacademy",
+        "repo": "school-lms-desktop"
+      }
+    ],
     "files": [
       {
         "from": "build",
